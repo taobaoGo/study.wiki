@@ -25,9 +25,8 @@ source /etc/profile
 Goland-->View-->Tools Window-->Database
 
 ### package
-国内代理 
-set GOPROXY=https://goproxy.cn
-https://www.jianshu.com/p/a537ee63d606
+- 国内代理 : set GOPROXY=https://goproxy.cn
+- 不代理方案: https://www.jianshu.com/p/a537ee63d606
 
 # 工作区work space
 ## mod
