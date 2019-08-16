@@ -20,9 +20,9 @@ export PATH=$GOROOT/bin:$GOPATH/bin:$PATH
 # 保存完成后执行
 source /etc/profile
 ```
-# IDE
-## Goland中的数据库工具
-Goland-->View-->Tools Window-->Database
+### IDE
+- 数据库:View-->Tools Window-->Database
+- 项目配置:选中main.go然后run-->Add/Edit config
 
 ### package
 - 国内代理 : set GOPROXY=https://goproxy.cn
