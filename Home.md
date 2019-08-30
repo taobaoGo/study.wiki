@@ -12,3 +12,4 @@ if owner != user {
     obj.SetOwner(user)
 }
 ```
+https://bingohuang.gitbooks.io/effective-go-zh-en/content/04_Names.html
