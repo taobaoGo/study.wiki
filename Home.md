@@ -2,6 +2,7 @@ golang.google.cn
 go-zh.org
 
 ## tour
+离线安装"go-tour-zh"
 ```shell
 sudo apt-get install mercurial python-nautilus tortoisehg
 mkdir -p $GOPATH/src/bitbucket.org/mkiespook
