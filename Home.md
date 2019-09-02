@@ -19,3 +19,6 @@ cd $GOPATH/src/bitbucket.org/mikespook/go-tour-zh/gotour
 go install 
 nohup $GOPAHT/bin/gotour&
 ```
+
+https://blog.csdn.net/zhang8058/article/details/42430543
+http://golang.org/doc/articles/gos_declaration_syntax.html
