@@ -5,8 +5,8 @@ go-zh.org
 离线安装"go-tour-zh"
 ```shell
 sudo apt-get install mercurial python-nautilus tortoisehg
-mkdir -p $GOPATH/src/bitbucket.org/mkiespook
-cd $GOPATH/src/bitbucket.org/mkiespook
+mkdir -p $GOPATH/src/bitbucket.org/mikiespook
+cd $GOPATH/src/bitbucket.org/mikiespook
 hg clone https://bitbucket.org/mikespook/go-tour-zh
 mkdir -p $GOPATH/src/golang.org/x/
 cd $GOPATH/src/golang.org/x/
