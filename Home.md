@@ -11,8 +11,8 @@ git clone  http://github.com/golang/tools
 
 # install hg and clone code
 sudo apt-get install mercurial python-nautilus tortoisehg
-mkdir -p $GOPATH/src/bitbucket.org/mikiespook
-cd $GOPATH/src/bitbucket.org/mikiespook
+mkdir -p $GOPATH/src/bitbucket.org/mikespook
+cd $GOPATH/src/bitbucket.org/mikespook
 hg clone https://bitbucket.org/mikespook/go-tour-zh
 
 cd $GOPATH/src/bitbucket.org/mikespook/go-tour-zh/gotour
