@@ -17,5 +17,5 @@ hg clone https://bitbucket.org/mikespook/go-tour-zh
 
 cd $GOPATH/src/bitbucket.org/mikespook/go-tour-zh/gotour
 go install 
-nohup ./bin/gotour&
+nohup $GOPAHT/bin/gotour&
 ```
