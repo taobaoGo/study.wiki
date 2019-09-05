@@ -8,6 +8,7 @@
 - Getters Setters
   - 未导出字段的Getter方法禁止前缀"Get",应该首字母大写.
   - 设置器方法加前缀"Set"
+- 函数外的每个语句都必须以关键字开始（var 、 func 、等等）， := 结构不能使用在函数外。
 ```go
 owner := obj.Owner()
 if owner != user {
