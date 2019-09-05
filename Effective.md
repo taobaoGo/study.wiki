@@ -53,4 +53,14 @@ if err != nil {
 codeUsing(f, d)
 ```
 
+## function
+- 返回值可命名,给返回值赋值后可以直接返回
+```go
+func split(sum int) (x, y int) {
+	x = sum * 4 / 9
+	y = sum - x
+	return
+}
+```
+
 https://bingohuang.gitbooks.io/effective-go-zh-en/content/04_Names.html
