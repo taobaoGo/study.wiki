@@ -1,4 +1,14 @@
 ## names
+- 变量和函数参数入参类型在后面.
+- 变量初始值,不同类型的可以一次声明和赋值.
+```go
+var i, j int = 1, 2
+func main() {
+       // 不同类型的可以一次声明和赋值.
+	var c, python, java = true, false, "no!"
+	fmt.Println(i, j, c, python, java)
+}
+```
 - 包外是否可见:首字母大写字母可见,小写不可见.
 - package
   - 小写**单个**单词(禁止用驼峰或蛇型命名).
