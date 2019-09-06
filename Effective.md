@@ -74,5 +74,7 @@ func split(sum int) (x, y int) {
 	return
 }
 ```
+## memory
+多GO程共享变量V时，变量V要确保W在R之前，并且W后R之前无其它W'写入操作，才能保证R读到的值是W。
 
 https://bingohuang.gitbooks.io/effective-go-zh-en/content/04_Names.html
